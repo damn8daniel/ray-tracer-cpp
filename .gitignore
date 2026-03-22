@@ -1,0 +1,24 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output images
+*.png
+*.bmp
+*.hdr
+!scenes/*.png
+
+# Compiled
+*.o
+*.a
+*.so
+*.dylib

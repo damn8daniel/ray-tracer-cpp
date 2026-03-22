@@ -1,0 +1,72 @@
+{
+    "render": {
+        "width": 600,
+        "height": 600,
+        "samples": 100,
+        "max_depth": 50,
+        "gamma": 2.2,
+        "background": [0, 0, 0]
+    },
+    "camera": {
+        "look_from": [278, 278, -800],
+        "look_at": [278, 278, 0],
+        "vup": [0, 1, 0],
+        "fov": 40.0,
+        "aperture": 0.0,
+        "focus_dist": 1.0
+    },
+    "objects": [
+        {
+            "type": "rect", "axis": "yz",
+            "a0": 0, "a1": 555, "b0": 0, "b1": 555, "k": 555,
+            "material": { "type": "lambertian", "color": [0.12, 0.45, 0.15] }
+        },
+        {
+            "type": "rect", "axis": "yz",
+            "a0": 0, "a1": 555, "b0": 0, "b1": 555, "k": 0,
+            "material": { "type": "lambertian", "color": [0.65, 0.05, 0.05] }
+        },
+        {
+            "type": "rect", "axis": "xz",
+            "a0": 0, "a1": 555, "b0": 0, "b1": 555, "k": 0,
+            "material": { "type": "lambertian", "color": [0.73, 0.73, 0.73] }
+        },
+        {
+            "type": "rect", "axis": "xz",
+            "a0": 0, "a1": 555, "b0": 0, "b1": 555, "k": 555,
+            "material": { "type": "lambertian", "color": [0.73, 0.73, 0.73] }
+        },
+        {
+            "type": "rect", "axis": "xy",
+            "a0": 0, "a1": 555, "b0": 0, "b1": 555, "k": 555,
+            "material": { "type": "lambertian", "color": [0.73, 0.73, 0.73] }
+        },
+        {
+            "type": "rect", "axis": "xz",
+            "a0": 213, "a1": 343, "b0": 227, "b1": 332, "k": 554,
+            "material": { "type": "light", "color": [1, 1, 1], "intensity": 15.0 }
+        },
+        {
+            "type": "sphere",
+            "center": [190, 90, 190],
+            "radius": 90,
+            "material": { "type": "dielectric", "ior": 1.5 }
+        },
+        {
+            "type": "sphere",
+            "center": [368, 90, 350],
+            "radius": 90,
+            "material": { "type": "metal", "color": [0.8, 0.85, 0.88], "fuzz": 0.0 }
+        }
+    ],
+    "lights": [
+        {
+            "type": "area",
+            "position": [213, 554, 227],
+            "u": [130, 0, 0],
+            "v": [0, 0, 105],
+            "color": [1, 1, 1],
+            "intensity": 15.0
+        }
+    ]
+}
